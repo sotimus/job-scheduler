@@ -1,2 +1,2 @@
 # job-scheduler
-An application to create jobs and maintain a list of jobs for daily, weekly schedules
+An application to create jobs and maintain a list of jobs for daily, weekly schedules using Python APIs. The project aims to simulate an environment with multiple jobs, all running in sequence using techniques such as workflow engines, job orchestration. We will create our data pipelines using SQL, cloud storage if possible and create metrics to monitor status of jobs and create observability metrics like trace and logs to monitor issues and failures as well.
